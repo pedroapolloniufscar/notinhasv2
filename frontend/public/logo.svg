@@ -1,0 +1,15 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#bg)"/>
+  <!-- N left vertical -->
+  <line x1="13" y1="12" x2="13" y2="36" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- N right vertical -->
+  <line x1="35" y1="12" x2="35" y2="36" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- N diagonal — emerald accent (the WhatsApp "bridge") -->
+  <line x1="13" y1="12" x2="35" y2="36" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+</svg>
